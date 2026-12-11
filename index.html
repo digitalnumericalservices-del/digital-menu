@@ -533,36 +533,42 @@
     }
 
     function buildOrderText() {
-      const shopName = tr(shopMeta, "shop_name") || clientId;
-      const currency = tr(shopMeta, "currency");
-      const lines = [
-        `${t("waIntro")} *${shopName}*:`,
-        `*${t("waFulfillment")}:* ${getFulfillmentLabel()}`,
-      ];
-      const addr = $("delivery-address").value.trim();
-      if (fulfillmentType === "delivery" && addr) {
-        lines.push(`*${t("waAddress")}:* ${addr}`);
-      }
-      lines.push("");
-      for (const { item, qty } of cart.values()) {
-        const name = tr(item, "item_name");
-        const unit = parsePriceNumber(item.price);
-        const linePrice = unit !== null
-          ? ` (${formatNumber(unit * qty)}${currency ? " " + currency : ""})`
-          : (item.price ? ` (${formatPrice(item.price)})` : "");
-        lines.push(`• ${qty}× ${name}${linePrice}`);
-      }
-      const { total, hasNumericPrice } = getCartSummary();
-      if (hasNumericPrice) {
-        lines.push(`
-*${t("waTotal")}:* ${formatNumber(total)}${currency ? " " + currency : ""}`);
-      }
-      const note = $("order-note").value.trim();
-      if (note) {
-        lines.push(`*${t("waNote")}:* ${note}`);
-      }
-      return lines.join("\n");
-    }
+  const shopName = tr(shopMeta, "shop_name") || clientId;
+  const currency = tr(shopMeta, "currency");
+  const lines = [
+    `${t("waIntro")} *${shopName}*:`,
+    `${t("waFulfillment")}: ${getFulfillmentLabel()}`,
+  ];
+
+  const addr = $("delivery-address").value.trim();
+  if (fulfillmentType === "delivery" && addr) {
+    lines.push(`${t("waAddress")}: ${addr}`);
+  }
+
+  lines.push("");
+
+  for (const { item, qty } of cart.values()) {
+    const name = tr(item, "item_name") || item.item_name || "صنف";
+    const unit = parsePriceNumber(item.price);
+    const linePrice = unit !== null
+      ? ` — ${formatNumber(unit * qty)}${currency ? " " + currency : ""}`
+      : (item.price ? ` — ${formatPrice(item.price)}` : "");
+    lines.push(`- ${qty} x ${name}${linePrice}`);
+  }
+
+  const { total, hasNumericPrice } = getCartSummary();
+  if (hasNumericPrice) {
+    lines.push("");
+    lines.push(`*${t("waTotal")}:* ${formatNumber(total)}${currency ? " " + currency : ""}`);
+  }
+
+  const note = $("order-note").value.trim();
+  if (note) {
+    lines.push(`${t("waNote")}: ${note}`);
+  }
+
+  return lines.join("\n");
+}
 
     function renderCartUI() {
       const { count, total, hasNumericPrice } = getCartSummary();
