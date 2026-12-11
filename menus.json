@@ -1,0 +1,52 @@
+{
+  "cafe_atlas": {
+    "name": "مقهى ومطعم الأطلس",
+    "name_fr": "Café & Restaurant Atlas",
+    "name_en": "Atlas Café & Restaurant",
+    "name_es": "Café y Restaurante Atlas",
+    "tagline": "نكهات أصيلة وقهوة مختصة",
+    "tagline_fr": "Saveurs authentiques et café de spécialité",
+    "tagline_en": "Authentic flavors & specialty coffee",
+    "tagline_es": "Sabores auténticos y café de especialidad",
+    "currency": "درهم",
+    "currency_fr": "DH",
+    "currency_en": "MAD",
+    "currency_es": "MAD",
+    "accent_color": "#d97706",
+    "whatsapp": "212600000000",
+    "items": [
+      {
+        "category": "مشروبات ساخنة",
+        "category_fr": "Boissons chaudes",
+        "category_en": "Hot Drinks",
+        "category_es": "Bebidas calientes",
+        "name": "إسبريسو مزدوج",
+        "name_fr": "Double Expresso",
+        "name_en": "Double Espresso",
+        "name_es": "Espresso Doble",
+        "description": "قهوة محمّصة طازجة بنكهة غنية",
+        "description_fr": "Café fraîchement torréfié aux arômes intenses",
+        "description_en": "Freshly roasted rich espresso",
+        "description_es": "Café recién tostado de sabor intenso",
+        "price": 18,
+        "available": true
+      },
+      {
+        "category": "حلويات",
+        "category_fr": "Desserts",
+        "category_en": "Desserts",
+        "category_es": "Postres",
+        "name": "تيراميسو منزلي",
+        "name_fr": "Tiramisu Maison",
+        "name_en": "Homemade Tiramisu",
+        "name_es": "Tiramisú Casero",
+        "description": "محضّر يومياً بكريمة الماسكاربوني",
+        "description_fr": "Préparé chaque jour au mascarpone",
+        "description_en": "Prepared daily with mascarpone cream",
+        "description_es": "Preparado diariamente con mascarpone",
+        "price": 32,
+        "available": true
+      }
+    ]
+  }
+}

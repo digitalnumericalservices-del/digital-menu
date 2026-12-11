@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إنشاء رمز QR · المنيو الرقمي</title>
+  <style>
+    :root { --accent:#d97706; --bg:#f8fafc; --text:#1e293b; --muted:#64748b; --border:#e2e8f0; }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif; }
+    body { background:var(--bg); color:var(--text); min-height:100vh; padding-bottom:40px; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { max-width:560px; margin:0 auto; padding:16px; }
+    .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; font-size:.9rem; color:var(--muted); }
+    h1 { font-size:1.4rem; margin-bottom:16px; }
+    .panel { background:#fff; border-radius:16px; padding:18px; box-shadow:0 2px 10px rgba(0,0,0,.05); margin-bottom:16px; }
+    label { display:block; font-size:.85rem; color:var(--muted); margin:12px 0 6px; }
+    label:first-child { margin-top:0; }
+    select, input { width:100%; padding:11px 12px; border:1px solid var(--border); border-radius:10px; font-size:1rem; background:#fff; color:var(--text); }
+    input.ltr { direction:ltr; text-align:left; }
+    :focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+    .card { text-align:center; padding:28px 20px; border-radius:20px; background:#fff; border-top:8px solid var(--accent); box-shadow:0 2px 14px rgba(0,0,0,.08); }
+    .card h2 { font-size:1.4rem; margin-bottom:4px; }
+    .card .sub { color:var(--muted); font-size:.9rem; margin-bottom:16px; }
+    .card img { width:min(280px,80%); height:auto; image-rendering:pixelated; }
+    .card .scan { margin-top:12px; font-weight:700; }
+    .card .url { margin-top:8px; font-size:.75rem; color:var(--muted); direction:ltr; word-break:break-all; }
+    .actions { display:flex; gap:10px; margin-top:16px; flex-wrap:wrap; }
+    .btn { flex:1; text-align:center; padding:12px 16px; border-radius:12px; border:none; cursor:pointer; font-size:.95rem; font-weight:700; background:var(--accent); color:#fff; }
+    .btn.dark { background:var(--text); }
+    .state { text-align:center; color:var(--muted); padding:24px 8px; }
+    @media print {
+      body { background:#fff; padding:0; }
+      .top, h1, .panel, .actions { display:none !important; }
+      .wrap { max-width:none; padding:0; }
+      .card { box-shadow:none; border:2px solid #000; border-top-width:10px; margin:0 auto; max-width:420px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top"><a href="./">← الصفحة الرئيسية</a><span>المنيو الرقمي</span></div>
+    <h1>إنشاء رمز QR</h1>
+
+    <div class="panel">
+      <label for="shop">المطعم</label>
+      <select id="shop"></select>
+
+      <label for="lang">لغة المنيو الافتراضية</label>
+      <select id="lang">
+        <option value="">تلقائي (حسب هاتف الزبون)</option>
+        <option value="ar">العربية</option>
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+        <option value="es">Español</option>
+      </select>
+
+      <label for="base">رابط الموقع (بعد النشر)</label>
+      <input id="base" class="ltr" type="url" inputmode="url" />
+    </div>
+
+    <div id="out" class="state">جاري التحميل...</div>
+    <div class="actions" id="actions" hidden>
+      <a class="btn" id="dl" download="qr.png">تحميل الرمز PNG</a>
+      <button class="btn dark" id="print" type="button">طباعة بطاقة الطاولة</button>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+  <script src="core.js"></script>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let shops = [];
+
+    // الرابط الافتراضي = مجلد هذه الصفحة
+    $("base").value = new URL("./", location.href).href.replace(/\/$/, "");
+
+    function buildUrl() {
+      const id = $("shop").value;
+      const base = $("base").value.trim().replace(/\/+$/, "");
+      if (!id || !/^https?:\/\//i.test(base)) return null;
+      const q = new URLSearchParams({ id });
+      if ($("lang").value) q.set("lang", $("lang").value);
+      return `${base}/?${q}`;
+    }
+
+    function render() {
+      const out = $("out");
+      const url = buildUrl();
+      const shop = shops.find(s => s.id === $("shop").value);
+      if (!url || !shop) {
+        out.className = "state"; out.textContent = "أدخل رابطاً صحيحاً يبدأ بـ https://";
+        $("actions").hidden = true; return;
+      }
+      if (typeof qrcode !== "function") {
+        out.className = "state"; out.textContent = "تعذّر تحميل مكتبة الرمز، تحقق من الاتصال بالإنترنت";
+        $("actions").hidden = true; return;
+      }
+      const qr = qrcode(0, "H");
+      qr.addData(url);
+      qr.make();
+      const dataUrl = qr.createDataURL(10, 4);
+
+      const accent = validColor(shop.meta.accent_color) ? shop.meta.accent_color : "#d97706";
+      document.documentElement.style.setProperty("--accent", accent);
+
+      out.className = "card";
+      out.replaceChildren(
+        el("h2", "", shop.meta.shop_name || shop.id),
+        el("p", "sub", shop.meta.tagline || "")
+      );
+      const img = document.createElement("img");
+      img.src = dataUrl; img.alt = "QR";
+      out.append(img, el("p", "scan", "امسح الرمز لعرض المنيو"), el("p", "url", url));
+
+      const dl = $("dl");
+      dl.href = dataUrl; dl.download = `qr_${shop.id}.png`;
+      $("actions").hidden = false;
+    }
+
+    (async function init() {
+      try {
+        const { records } = await loadRecords();
+        shops = groupShops(records);
+        if (!shops.length) { $("out").textContent = "لا توجد مطاعم في الجدول"; return; }
+        const sel = $("shop");
+        for (const s of shops) {
+          const o = document.createElement("option");
+          o.value = s.id; o.textContent = `${s.meta.shop_name || s.id} (${s.id})`;
+          sel.appendChild(o);
+        }
+        const wanted = new URLSearchParams(location.search).get("id");
+        if (wanted && shops.some(s => s.id === wanted)) sel.value = wanted;
+        render();
+      } catch (e) {
+        console.error(e);
+        $("out").textContent = "تعذّر تحميل قائمة المطاعم";
+      }
+    })();
+
+    ["shop", "lang"].forEach(id => $(id).addEventListener("change", render));
+    $("base").addEventListener("input", render);
+    $("print").addEventListener("click", () => window.print());
+  </script>
+</body>
+</html>
