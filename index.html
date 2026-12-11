@@ -56,7 +56,7 @@
     header.menu-head { background:var(--accent); color:#fff; padding:16px 16px 24px; text-align:center; border-bottom-left-radius:20px; border-bottom-right-radius:20px; }
     .topbar { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:14px; flex-wrap:wrap; }
     .back { display:none; }
-    .lang-switch { display:flex; gap:6px; flex-wrap:wrap; }
+    .lang-switch { display:flex; gap:6px; flex-wrap:wrap; margin-inline-start:auto; }
     .lang-btn { border:1px solid rgba(255,255,255,.55); background:transparent; color:#fff; padding:4px 12px; border-radius:999px; font-size:.8rem; cursor:pointer; }
     .lang-btn[aria-pressed="true"] { background:#fff; color:var(--accent); font-weight:700; }
     header.menu-head h1 { font-size:1.5rem; margin-bottom:6px; }
@@ -71,7 +71,7 @@
     .menu-list { display:flex; flex-direction:column; gap:12px; }
     .item-card { background:var(--card); border-radius:14px; padding:12px 14px; box-shadow:0 2px 8px rgba(0,0,0,.04); display:flex; align-items:center; gap:12px; }
     .item-card.unavailable { opacity:.55; }
-    .item-img { width:68px; height:68px; border-radius:12px; object-fit:cover; flex-shrink:0; background:#eef2f6; }
+    .item-img { width:76px; height:76px; border-radius:12px; object-fit:cover; flex-shrink:0; background:#eef2f6; }
     .item-info { flex:1; min-width:0; }
     .item-info h3 { font-size:1.05rem; margin-bottom:4px; }
     .item-info p { font-size:.85rem; color:var(--muted); line-height:1.4; }
@@ -111,7 +111,21 @@
     .fulfillment-btn[aria-pressed="true"] { background:var(--accent); color:#fff; border-color:var(--accent); }
     .address-input { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:12px; font-size:.9rem; margin-top:8px; color:var(--text); }
 
-    .note-input { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:12px; font-size:.9rem; margin-bottom:12px; resize:vertical; min-height:60px; color:var(--text); }
+    /* الطاولة والملاحظات والتقييم */
+    .table-wrap-box { margin-bottom:12px; }
+    .table-label { display:block; font-size:.82rem; color:var(--muted); margin-bottom:6px; font-weight:600; }
+    .table-input { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:12px; font-size:.9rem; color:var(--text); background:#fff; }
+
+    .note-wrap { margin-bottom:12px; }
+    .note-label { display:block; font-size:.82rem; color:var(--muted); margin-bottom:6px; font-weight:600; }
+    .note-input { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:12px; font-size:.9rem; resize:vertical; min-height:60px; color:var(--text); background:#fff; }
+
+    .rating-wrap { margin-bottom:12px; }
+    .rating-label { display:block; font-size:.82rem; color:var(--muted); margin-bottom:6px; font-weight:600; }
+    .rating-opts { display:flex; gap:6px; flex-wrap:wrap; }
+    .rating-btn { border:1px solid var(--border); background:#fff; color:var(--text); border-radius:10px; padding:7px 10px; font-size:.82rem; font-weight:600; cursor:pointer; }
+    .rating-btn[aria-pressed="true"] { background:var(--accent); color:#fff; border-color:var(--accent); }
+
     .cart-total { display:flex; justify-content:space-between; align-items:center; font-weight:700; font-size:1.05rem; padding:10px 0 14px; border-top:1px solid var(--border); }
     .wa-actions { display:flex; gap:8px; flex-wrap:wrap; }
     .wa-btn { flex:2; min-width:190px; background:#16a34a; color:#fff; border:none; border-radius:12px; padding:12px 16px; font-weight:700; font-size:.95rem; cursor:pointer; text-align:center; }
@@ -221,7 +235,21 @@
           <input type="text" id="delivery-address" class="address-input" autocomplete="street-address" hidden />
         </div>
 
-        <textarea id="order-note" class="note-input"></textarea>
+        <div class="table-wrap-box" id="table-wrap-box">
+          <label class="table-label" for="table-number" id="table-label"></label>
+          <input type="text" id="table-number" class="table-input" autocomplete="off" />
+        </div>
+
+        <div class="note-wrap">
+          <label class="note-label" for="order-note" id="note-label"></label>
+          <textarea id="order-note" class="note-input"></textarea>
+        </div>
+
+        <div class="rating-wrap">
+          <span class="rating-label" id="rating-label"></span>
+          <div class="rating-opts" id="rating-opts" role="group"></div>
+        </div>
+
         <div class="cart-total">
           <span id="sheet-total-label"></span>
           <span id="sheet-total-val" dir="ltr"></span>
@@ -290,12 +318,15 @@
         notFound:"المتجر غير موجود", error:"تعذّر تحميل المنيو", retry:"إعادة المحاولة",
         out:"غير متوفر حالياً", empty:"لا توجد نتائج", offline:"يتم عرض نسخة محفوظة",
         back:"→ كل المطاعم", add:"أضف للطلب", cartTitle:"سلة الطلب", close:"إغلاق",
-        total:"المجموع", notePlaceholder:"ملاحظات أو رقم الطاولة (اختياري)...",
+        total:"المجموع", noteLabel:"ملاحظات التحضير (اختياري)",
+        notePlaceholder:"مثال: بدون سكر، قليل الحار...",
+        tableLabel:"رقم الطاولة (اختياري)", tablePlaceholder:"مثال: طاولة 5 أو رقم 12...",
+        ratingLabel:"تقييمك للخدمة أو التجربة (اختياري)",
         sendWa:"إرسال الطلب عبر واتساب", copyOrder:"نسخ الطلب", copied:"تم النسخ ✓",
         clearCart:"تفريغ السلة", viewOrder:"عرض الطلب",
         fulfillmentLabel:"نوع الاستلام", dineIn:"داخل المطعم", takeaway:"سفري", delivery:"توصيل",
         addressPlaceholder:"عنوان التوصيل (الحي، الشارع، رقم المنزل)...",
-        waFulfillment:"نوع الطلب", waAddress:"العنوان",
+        waFulfillment:"نوع الطلب", waAddress:"العنوان", waTable:"الطاولة", waRating:"التقييم",
         itemsCount:(n)=>`${n} ${n===1?"صنف":"أصناف"} في الطلب`,
         waIntro:"مرحباً، أود طلب ما يلي من", waNote:"ملاحظة", waTotal:"المجموع",
         waNoPhone:"ملاحظة: لم يتم تحديد رقم واتساب للمتجر، سيتم فتح واتساب لاختيار المستلم.",
@@ -306,12 +337,15 @@
         notFound:"Établissement introuvable", error:"Impossible de charger le menu", retry:"Réessayer",
         out:"Indisponible", empty:"Aucun résultat", offline:"Version enregistrée affichée",
         back:"← Tous les lieux", add:"+ Ajouter", cartTitle:"Votre commande", close:"Fermer",
-        total:"Total", notePlaceholder:"Numéro de table ou remarque (optionnel)...",
+        total:"Total", noteLabel:"Remarques de préparation (optionnel)",
+        notePlaceholder:"Ex. : sans sucre, peu épicé...",
+        tableLabel:"Numéro de table (optionnel)", tablePlaceholder:"Ex. : Table 5 ou n° 12...",
+        ratingLabel:"Votre note sur le service (optionnel)",
         sendWa:"Commander sur WhatsApp", copyOrder:"Copier", copied:"Copié ✓",
         clearCart:"Vider le panier", viewOrder:"Voir la commande",
         fulfillmentLabel:"Mode de commande", dineIn:"Sur place", takeaway:"À emporter", delivery:"Livraison",
         addressPlaceholder:"Adresse de livraison (quartier, rue, n°)...",
-        waFulfillment:"Mode", waAddress:"Adresse",
+        waFulfillment:"Mode", waAddress:"Adresse", waTable:"Table", waRating:"Note",
         itemsCount:(n)=>`${n} ${n===1?"article":"articles"}`,
         waIntro:"Bonjour, je souhaite commander chez", waNote:"Note", waTotal:"Total",
         waNoPhone:"Note : aucun numéro WhatsApp défini, WhatsApp ouvrira la liste des contacts.",
@@ -322,12 +356,15 @@
         notFound:"Venue not found", error:"Could not load the menu", retry:"Retry",
         out:"Currently unavailable", empty:"No results", offline:"Showing saved version",
         back:"← All venues", add:"+ Add", cartTitle:"Your order", close:"Close",
-        total:"Total", notePlaceholder:"Table number or note (optional)...",
+        total:"Total", noteLabel:"Preparation notes (optional)",
+        notePlaceholder:"e.g. no sugar, mild spice...",
+        tableLabel:"Table number (optional)", tablePlaceholder:"e.g. Table 5 or #12...",
+        ratingLabel:"Rate your experience (optional)",
         sendWa:"Order on WhatsApp", copyOrder:"Copy", copied:"Copied ✓",
         clearCart:"Clear cart", viewOrder:"View order",
         fulfillmentLabel:"Order type", dineIn:"Dine-in", takeaway:"Takeaway", delivery:"Delivery",
         addressPlaceholder:"Delivery address (area, street, building)...",
-        waFulfillment:"Order type", waAddress:"Address",
+        waFulfillment:"Order type", waAddress:"Address", waTable:"Table", waRating:"Rating",
         itemsCount:(n)=>`${n} ${n===1?"item":"items"}`,
         waIntro:"Hello, I would like to order from", waNote:"Note", waTotal:"Total",
         waNoPhone:"Note: no WhatsApp number configured; WhatsApp will open contact selection.",
@@ -338,12 +375,15 @@
         notFound:"Local no encontrado", error:"No se pudo cargar el menú", retry:"Reintentar",
         out:"No disponible", empty:"Sin resultados", offline:"Mostrando versión guardada",
         back:"← Todos los locales", add:"+ Añadir", cartTitle:"Tu pedido", close:"Cerrar",
-        total:"Total", notePlaceholder:"Número de mesa o nota (opcional)...",
+        total:"Total", noteLabel:"Notas de preparación (opcional)",
+        notePlaceholder:"Ej.: sin azúcar, poco picante...",
+        tableLabel:"Número de mesa (opcional)", tablePlaceholder:"Ej.: Mesa 5 o n.º 12...",
+        ratingLabel:"Valora tu experiencia (opcional)",
         sendWa:"Pedir por WhatsApp", copyOrder:"Copiar", copied:"Copiado ✓",
         clearCart:"Vaciar carrito", viewOrder:"Ver pedido",
         fulfillmentLabel:"Tipo de pedido", dineIn:"En local", takeaway:"Para llevar", delivery:"A domicilio",
         addressPlaceholder:"Dirección de entrega (barrio, calle, número)...",
-        waFulfillment:"Tipo", waAddress:"Dirección",
+        waFulfillment:"Tipo", waAddress:"Dirección", waTable:"Mesa", waRating:"Valoración",
         itemsCount:(n)=>`${n} ${n===1?"artículo":"artículos"}`,
         waIntro:"Hola, me gustaría pedir en", waNote:"Nota", waTotal:"Total",
         waNoPhone:"Nota: no hay número de WhatsApp configurado; se abrirá WhatsApp para elegir contacto.",
@@ -351,9 +391,12 @@
       },
     };
 
+    const RATING_CHOICES = ["5 ★", "4 ★", "3 ★", "2 ★", "1 ★"];
+
     let lang = pickInitialLang();
     let items = [], shopMeta = {}, activeCategory = "__all__", searchQuery = "", usingCache = false;
     let fulfillmentType = "dine_in"; // "dine_in" | "takeaway" | "delivery"
+    let selectedRating = "";
     const cart = new Map(); // key -> { key, item, qty }
     const t = (k) => UI[lang][k];
 
@@ -364,10 +407,27 @@
     }
     const tr = (obj, f) => (obj[`${f}_${lang}`] || obj[f] || "").trim();
 
+    function renderRatingUI() {
+      $("rating-label").textContent = t("ratingLabel");
+      const box = $("rating-opts");
+      box.replaceChildren();
+      for (const r of RATING_CHOICES) {
+        const b = el("button", "rating-btn", r);
+        b.type = "button";
+        b.setAttribute("aria-pressed", String(selectedRating === r));
+        b.onclick = () => {
+          selectedRating = selectedRating === r ? "" : r;
+          renderRatingUI();
+        };
+        box.appendChild(b);
+      }
+    }
+
     function renderFulfillmentUI() {
       $("fulfillment-label").textContent = t("fulfillmentLabel");
       $("delivery-address").placeholder = t("addressPlaceholder");
       $("delivery-address").hidden = fulfillmentType !== "delivery";
+      $("table-wrap-box").hidden = fulfillmentType === "delivery";
 
       const box = $("fulfillment-opts");
       box.replaceChildren();
@@ -397,12 +457,16 @@
       $("open-cart-btn").textContent = t("viewOrder");
       $("sheet-title").textContent = t("cartTitle");
       $("close-cart-btn").textContent = t("close");
+      $("table-label").textContent = t("tableLabel");
+      $("table-number").placeholder = t("tablePlaceholder");
+      $("note-label").textContent = t("noteLabel");
       $("order-note").placeholder = t("notePlaceholder");
       $("sheet-total-label").textContent = t("total");
       $("send-wa-btn").textContent = t("sendWa");
       $("copy-order-btn").textContent = t("copyOrder");
       $("clear-cart-btn").textContent = t("clearCart");
       renderFulfillmentUI();
+      renderRatingUI();
 
       const phone = cleanWhatsAppPhone(shopMeta.whatsapp);
       $("wa-hint").textContent = phone ? t("waWithPhone") : t("waNoPhone");
@@ -422,7 +486,7 @@
     }
 
     function applyShopTexts() {
-      const name = tr(shopMeta, "shop_name") || "Menu";
+      const name = tr(shopMeta, "shop_name") || shopMeta.shop_name || clientId || "Menu";
       $("shop-name").textContent = name;
       $("shop-tagline").textContent = tr(shopMeta, "tagline");
       document.title = name;
@@ -499,7 +563,7 @@
     function formatPrice(price) {
       const n = parsePriceNumber(price);
       const num = n !== null ? formatNumber(n) : price;
-      return `${num} ${tr(shopMeta, "currency")}`.trim();
+      return `${num} ${tr(shopMeta, "currency") || shopMeta.currency || ""}`.trim();
     }
 
     function setQty(key, nextQty) {
@@ -533,42 +597,51 @@
     }
 
     function buildOrderText() {
-  const shopName = tr(shopMeta, "shop_name") || clientId;
-  const currency = tr(shopMeta, "currency");
-  const lines = [
-    `${t("waIntro")} *${shopName}*:`,
-    `${t("waFulfillment")}: ${getFulfillmentLabel()}`,
-  ];
+      const shopName = tr(shopMeta, "shop_name") || shopMeta.shop_name || clientId || "المتجر";
+      const currency = tr(shopMeta, "currency") || shopMeta.currency || "";
+      const lines = [
+        `${t("waIntro")} *${shopName}*:`,
+        `${t("waFulfillment")}: ${getFulfillmentLabel()}`
+      ];
 
-  const addr = $("delivery-address").value.trim();
-  if (fulfillmentType === "delivery" && addr) {
-    lines.push(`${t("waAddress")}: ${addr}`);
-  }
+      const tableNum = $("table-number").value.trim();
+      if (fulfillmentType !== "delivery" && tableNum) {
+        lines.push(`*${t("waTable")}:* ${tableNum}`);
+      }
 
-  lines.push("");
+      const addr = $("delivery-address").value.trim();
+      if (fulfillmentType === "delivery" && addr) {
+        lines.push(`*${t("waAddress")}:* ${addr}`);
+      }
 
-  for (const { item, qty } of cart.values()) {
-    const name = tr(item, "item_name") || item.item_name || "صنف";
-    const unit = parsePriceNumber(item.price);
-    const linePrice = unit !== null
-      ? ` — ${formatNumber(unit * qty)}${currency ? " " + currency : ""}`
-      : (item.price ? ` — ${formatPrice(item.price)}` : "");
-    lines.push(`- ${qty} x ${name}${linePrice}`);
-  }
+      lines.push("");
 
-  const { total, hasNumericPrice } = getCartSummary();
-  if (hasNumericPrice) {
-    lines.push("");
-    lines.push(`*${t("waTotal")}:* ${formatNumber(total)}${currency ? " " + currency : ""}`);
-  }
+      for (const { item, qty } of cart.values()) {
+        const name = tr(item, "item_name") || item.item_name || "صنف";
+        const unit = parsePriceNumber(item.price);
+        const linePrice = unit !== null
+          ? ` — ${formatNumber(unit * qty)}${currency ? " " + currency : ""}`
+          : (item.price ? ` — ${formatPrice(item.price)}` : "");
+        lines.push(`• ${qty} × ${name}${linePrice}`);
+      }
 
-  const note = $("order-note").value.trim();
-  if (note) {
-    lines.push(`${t("waNote")}: ${note}`);
-  }
+      const { total, hasNumericPrice } = getCartSummary();
+      if (hasNumericPrice) {
+        lines.push("");
+        lines.push(`*${t("waTotal")}:* ${formatNumber(total)}${currency ? " " + currency : ""}`);
+      }
 
-  return lines.join("\n");
-}
+      const note = $("order-note").value.trim();
+      if (note) {
+        lines.push(`*${t("waNote")}:* ${note}`);
+      }
+
+      if (selectedRating) {
+        lines.push(`*${t("waRating")}:* ${selectedRating}`);
+      }
+
+      return lines.join("\n");
+    }
 
     function renderCartUI() {
       const { count, total, hasNumericPrice } = getCartSummary();
@@ -581,7 +654,7 @@
       bar.hidden = false;
       $("cart-count-label").textContent = t("itemsCount")(count);
       const formattedTotal = hasNumericPrice
-        ? `${formatNumber(total)} ${tr(shopMeta, "currency")}`.trim()
+        ? `${formatNumber(total)} ${tr(shopMeta, "currency") || shopMeta.currency || ""}`.trim()
         : "";
       $("cart-total-label").textContent = formattedTotal ? `${t("total")}: ${formattedTotal}` : "";
       $("sheet-total-val").textContent = formattedTotal || "—";
@@ -591,7 +664,7 @@
       for (const { key, item, qty } of cart.values()) {
         const row = el("div", "cart-row");
         const info = el("div", "cart-row-info");
-        info.append(el("strong", "", tr(item, "item_name")));
+        info.append(el("strong", "", tr(item, "item_name") || item.item_name || ""));
         const unit = parsePriceNumber(item.price);
         if (unit !== null) {
           info.append(el("small", "", formatPrice(unit * qty)));
@@ -634,13 +707,13 @@
         const card = el("article", "item-card" + (available ? "" : " unavailable"));
         if (validImage(it.image)) {
           const img = el("img", "item-img");
-          img.src = it.image; img.alt = tr(it, "item_name");
+          img.src = it.image; img.alt = tr(it, "item_name") || it.item_name || "";
           img.loading = "lazy"; img.referrerPolicy = "no-referrer";
           img.onerror = () => img.remove();
           card.appendChild(img);
         }
         const info = el("div", "item-info");
-        info.append(el("h3", "", tr(it, "item_name")), el("p", "", tr(it, "description")));
+        info.append(el("h3", "", tr(it, "item_name") || it.item_name || ""), el("p", "", tr(it, "description") || it.description || ""));
         if (!available) info.appendChild(el("span", "badge-out", t("out")));
 
         const side = el("div", "item-side");
@@ -686,10 +759,13 @@
     });
     $("clear-cart-btn").addEventListener("click", () => {
       cart.clear();
+      $("table-number").value = "";
       $("order-note").value = "";
       $("delivery-address").value = "";
       fulfillmentType = "dine_in";
+      selectedRating = "";
       renderFulfillmentUI();
+      renderRatingUI();
       renderItems();
       renderCartUI();
     });
