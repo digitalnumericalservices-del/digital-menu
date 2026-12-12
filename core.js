@@ -1,5 +1,5 @@
 /* الكود المشترك بين index.html و qr.html */
-const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/1pG8DJqpFxUjSWO51SP03UaixdK3IgGV5JJXBPF7vkSI/pub?gid=0&single=true&output=csv";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/1pG8DJqpFxUjSWO51SP03UaixdK3IgGV5JJXBPF7vkSI/pub?gid=0&single=true&output=csv";
 const FALLBACK_JSON = "menus.json";
 const FETCH_TIMEOUT_MS = 8000;
 const CACHE_KEY = "menu_csv_cache_v1";
