@@ -1,0 +1,75 @@
+{
+  "client_id": "al_sham_grills",
+  "shop_name": {
+    "ar": "مشويات الشام",
+    "en": "Al-Sham Grills",
+    "fr": "Grillades Al-Sham",
+    "es": "Parrillas Al-Sham"
+  },
+  "tagline": {
+    "ar": "أشهى المشويات والمقبلات الشامية على الفحم",
+    "en": "Finest Charcoal Levantine Grills & Mezze",
+    "fr": "Meilleures Grillades Levantines au Charbon & Mezzés",
+    "es": "Las Mejores Parrillas Levantinas al Carbón y Mezze"
+  },
+  "currency": {
+    "ar": "ر.س",
+    "en": "SAR",
+    "fr": "SAR",
+    "es": "SAR"
+  },
+  "accent_color": "#b45309",
+  "whatsapp": "",
+  "items": [
+    {
+      "id": "al_sham_grills_1",
+      "category": {
+        "ar": "مشويات مشكلة",
+        "en": "Mixed Grills",
+        "fr": "Grillades Mixtes",
+        "es": "Parrillada Mixta"
+      },
+      "name": {
+        "ar": "مشكل مشويات شامية",
+        "en": "Levantine Mixed Grill Platter",
+        "fr": "Assiette de Grillades Mixtes Levantines",
+        "es": "Plato Mixto de Parrilla Levantina"
+      },
+      "description": {
+        "ar": "كباب حلبي، شيش طاووق، وأوصال لحم مشوية على الفحم مع خبز محمص | الحجم: كبير",
+        "en": "Aleppo kebab, shish tawook, and charcoal-grilled lamb cubes with toasted bread",
+        "fr": "Kebab d'Alep, chich taouk et cubes d'agneau grillés au charbon avec pain grillé",
+        "es": "Kebab de Alepo, shish tawook y cubos de cordero a la brasa con pan tostado"
+      },
+      "price": 68,
+      "portion_size": "Large",
+      "available": true,
+      "image": "images/as_img_mixed_grill.png"
+    },
+    {
+      "id": "al_sham_grills_2",
+      "category": {
+        "ar": "مقبلات باردة",
+        "en": "Cold Mezze",
+        "fr": "Mezzés Froids",
+        "es": "Mezze Fríos"
+      },
+      "name": {
+        "ar": "حمص بيروتي",
+        "en": "Beiruti Hummus",
+        "fr": "Houmous Beyrouthin",
+        "es": "Hummus Beiruti"
+      },
+      "description": {
+        "ar": "حمص بالطحينة مع البقدونس والثوم وزيت الزيتون البكر | الحجم: عادي",
+        "en": "Creamy tahini hummus topped with parsley, garlic, and extra virgin olive oil",
+        "fr": "Houmous crémeux au tahini garni de persil, d'ail et d'huile d'olive vierge extra",
+        "es": "Hummus cremoso de tahini con perejil, ajo y aceite de oliva virgen extra"
+      },
+      "price": 18,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/as_img_hummus.png"
+    }
+  ]
+}

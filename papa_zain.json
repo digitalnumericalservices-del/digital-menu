@@ -1,0 +1,200 @@
+{
+  "client_id": "papa_zain",
+  "shop_name": {
+    "ar": "مطعم بابا زين",
+    "en": "Papa Zain Restaurant",
+    "fr": "Restaurant Papa Zain",
+    "es": "Restaurante Papa Zain"
+  },
+  "tagline": {
+    "ar": "الباجور ش 10 بجوار مسجد الشهيد رضا والي · 01014418248",
+    "en": "El Bagour, St. 10 next to El-Shahid Reda Wali Mosque · 01014418248",
+    "fr": "El Bagour, Rue 10 à côté de la mosquée El-Shahid Reda Wali · 01014418248",
+    "es": "El Bagour, Calle 10 junto a la mezquita El-Shahid Reda Wali · 01014418248"
+  },
+  "currency": {
+    "ar": "ج.م",
+    "en": "EGP",
+    "fr": "EGP",
+    "es": "EGP"
+  },
+  "accent_color": "#d97706",
+  "whatsapp": "201014418248",
+  "items": [
+    {
+      "id": "papa_zain_1",
+      "category": {
+        "ar": "الركن السوري - سندوتشات سوري",
+        "en": "Syrian Corner - Sandwiches",
+        "fr": "Coin Syrien - Sandwichs",
+        "es": "Rincón Sirio - Sándwiches"
+      },
+      "name": {
+        "ar": "جبن مقلية",
+        "en": "Fried Cheese Syrian Sandwich",
+        "fr": "Sandwich Syrien Fromage Frit",
+        "es": "Sándwich Sirio de Queso Frito"
+      },
+      "description": {
+        "ar": "سندوتش سوري | حجم: عادي",
+        "en": "Syrian sandwich",
+        "fr": "Sandwich syrien",
+        "es": "Sándwich sirio"
+      },
+      "price": 25,
+      "portion_size": "عادي",
+      "available": true,
+      "image": "images/pz_img_shawarma_roll.png"
+    },
+    {
+      "id": "papa_zain_2",
+      "category": {
+        "ar": "الركن السوري - سندوتشات سوري",
+        "en": "Syrian Corner - Sandwiches",
+        "fr": "Coin Syrien - Sandwichs",
+        "es": "Rincón Sirio - Sándwiches"
+      },
+      "name": {
+        "ar": "كبدة إسكندراني",
+        "en": "Alexandrian Liver Sandwich",
+        "fr": "Sandwich Foie Alexandrin",
+        "es": "Sándwich de Hígado Alejandrino"
+      },
+      "description": {
+        "ar": "سندوتش سوري | حجم: عادي",
+        "en": "Syrian sandwich",
+        "fr": "Sandwich syrien",
+        "es": "Sándwich sirio"
+      },
+      "price": 25,
+      "portion_size": "عادي",
+      "available": true,
+      "image": "images/pz_img_shawarma_roll.png"
+    },
+    {
+      "id": "papa_zain_3",
+      "category": {
+        "ar": "الركن السوري - سندوتشات سوري",
+        "en": "Syrian Corner - Sandwiches",
+        "fr": "Coin Syrien - Sandwichs",
+        "es": "Rincón Sirio - Sándwiches"
+      },
+      "name": {
+        "ar": "هوت دوج مكسيكانو",
+        "en": "Mexican Hot Dog Sandwich",
+        "fr": "Sandwich Hot-Dog Mexicain",
+        "es": "Sándwich Hot Dog Mexicano"
+      },
+      "description": {
+        "ar": "سندوتش سوري | حجم: عادي",
+        "en": "Syrian sandwich",
+        "fr": "Sandwich syrien",
+        "es": "Sándwich sirio"
+      },
+      "price": 35,
+      "portion_size": "عادي",
+      "available": true,
+      "image": "images/pz_img_shawarma_roll.png"
+    },
+    {
+      "id": "papa_zain_4",
+      "category": {
+        "ar": "الركن السوري - سندوتشات سوري",
+        "en": "Syrian Corner - Sandwiches",
+        "fr": "Coin Syrien - Sandwichs",
+        "es": "Rincón Sirio - Sándwiches"
+      },
+      "name": {
+        "ar": "ستربس أو زنجر",
+        "en": "Strips or Zinger Sandwich",
+        "fr": "Sandwich Strips ou Zinger",
+        "es": "Sándwich de Tiras o Zinger"
+      },
+      "description": {
+        "ar": "سندوتش سوري | حجم: عادي",
+        "en": "Syrian sandwich",
+        "fr": "Sandwich syrien",
+        "es": "Sándwich sirio"
+      },
+      "price": 50,
+      "portion_size": "عادي",
+      "available": true,
+      "image": "images/pz_img_shawarma_roll.png"
+    },
+    {
+      "id": "papa_zain_5",
+      "category": {
+        "ar": "الركن السوري - سندوتشات سوري",
+        "en": "Syrian Corner - Sandwiches",
+        "fr": "Coin Syrien - Sandwichs",
+        "es": "Rincón Sirio - Sándwiches"
+      },
+      "name": {
+        "ar": "كفتة",
+        "en": "Kofta Syrian Sandwich",
+        "fr": "Sandwich Syrien Kofta",
+        "es": "Sándwich Sirio de Kofta"
+      },
+      "description": {
+        "ar": "سندوتش سوري | حجم: عادي",
+        "en": "Syrian sandwich",
+        "fr": "Sandwich syrien",
+        "es": "Sándwich sirio"
+      },
+      "price": 40,
+      "portion_size": "عادي",
+      "available": true,
+      "image": "images/pz_img_shawarma_roll.png"
+    },
+    {
+      "id": "papa_zain_6",
+      "category": {
+        "ar": "الركن السوري - سندوتشات سوري",
+        "en": "Syrian Corner - Sandwiches",
+        "fr": "Coin Syrien - Sandwichs",
+        "es": "Rincón Sirio - Sándwiches"
+      },
+      "name": {
+        "ar": "شاورما فراخ",
+        "en": "Chicken Shawarma Sandwich",
+        "fr": "Sandwich Shawarma Poulet",
+        "es": "Sándwich Shawarma de Pollo"
+      },
+      "description": {
+        "ar": "سندوتش سوري | حجم: عادي",
+        "en": "Syrian sandwich",
+        "fr": "Sandwich syrien",
+        "es": "Sándwich sirio"
+      },
+      "price": 50,
+      "portion_size": "عادي",
+      "available": true,
+      "image": "images/pz_img_shawarma_roll.png"
+    },
+    {
+      "id": "papa_zain_7",
+      "category": {
+        "ar": "الركن السوري - سندوتشات سوري",
+        "en": "Syrian Corner - Sandwiches",
+        "fr": "Coin Syrien - Sandwichs",
+        "es": "Rincón Sirio - Sándwiches"
+      },
+      "name": {
+        "ar": "فاهيتا فراخ",
+        "en": "Chicken Fajita Sandwich",
+        "fr": "Sandwich Fajita Poulet",
+        "es": "Sándwich Fajita de Pollo"
+      },
+      "description": {
+        "ar": "سندوتش سوري | حجم: عادي",
+        "en": "Syrian sandwich",
+        "fr": "Sandwich syrien",
+        "es": "Sándwich sirio"
+      },
+      "price": 50,
+      "portion_size": "عادي",
+      "available": true,
+      "image": "images/pz_img_shawarma_roll.png"
+    }
+  ]
+}

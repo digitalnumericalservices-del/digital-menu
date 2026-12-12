@@ -1,0 +1,100 @@
+{
+  "client_id": "cafe_atlas",
+  "shop_name": {
+    "ar": "مقهى ومطعم الأطلس",
+    "en": "Atlas Café & Restaurant",
+    "fr": "Café & Restaurant Atlas",
+    "es": "Café y Restaurante Atlas"
+  },
+  "tagline": {
+    "ar": "قهوة مختصة ونكهات أصيلة",
+    "en": "Specialty Coffee & Authentic Flavors",
+    "fr": "Café de Spécialité & Saveurs Authentiques",
+    "es": "Café de Especialidad y Sabores Auténticos"
+  },
+  "currency": {
+    "ar": "درهم",
+    "en": "MAD",
+    "fr": "DH",
+    "es": "MAD"
+  },
+  "accent_color": "#d97706",
+  "whatsapp": "212660000000",
+  "items": [
+    {
+      "id": "cafe_atlas_1",
+      "category": {
+        "ar": "قهوة ومشروبات",
+        "en": "Coffee & Beverages",
+        "fr": "Café & Boissons",
+        "es": "Café y Bebidas"
+      },
+      "name": {
+        "ar": "إسبريسو مزدوج",
+        "en": "Double Espresso",
+        "fr": "Double Espresso",
+        "es": "Espresso Doble"
+      },
+      "description": {
+        "ar": "حبوب أرابيكا محمصة طازجة | الحجم: عادي",
+        "en": "Freshly roasted Arabica beans",
+        "fr": "Grains d'Arabica fraîchement torréfiés",
+        "es": "Granos de Arábica recién tostados"
+      },
+      "price": 18,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "https://media.istockphoto.com/id/1126871442/photo/coffee-cup.jpg?s=1024x1024&w=is&k=20&c=1HjwBfNBeyL1UGq--hi3DEqBLrAO5BYPKCaxK8EX5eg="
+    },
+    {
+      "id": "cafe_atlas_2",
+      "category": {
+        "ar": "أطباق رئيسية",
+        "en": "Main Courses",
+        "fr": "Plats Principaux",
+        "es": "Platos Principales"
+      },
+      "name": {
+        "ar": "طاجين دجاج بالزيتون",
+        "en": "Chicken Tajine with Olives",
+        "fr": "Tajine de Poulet aux Olives",
+        "es": "Tajine de Pollo con Aceitunas"
+      },
+      "description": {
+        "ar": "يقدم ساخناً مع الخبز | الحجم: عادي",
+        "en": "Served hot with bread",
+        "fr": "Servi chaud avec du pain",
+        "es": "Servido caliente con pan"
+      },
+      "price": 65,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "https://media.istockphoto.com/id/1830172216/photo/tajine-zitoune-is-an-algerian-stew-dish-that-consists-of-chicken-cooked-with-carrots-and.jpg?s=1024x1024&w=is&k=20&c=jioWMGgDBUNXjhuTnUsRsHUJyxcXyznxEqB2rWN6Bmk="
+    },
+    {
+      "id": "cafe_atlas_3",
+      "category": {
+        "ar": "حلويات",
+        "en": "Desserts",
+        "fr": "Desserts",
+        "es": "Postres"
+      },
+      "name": {
+        "ar": "تيراميسو منزلي",
+        "en": "Homemade Tiramisu",
+        "fr": "Tiramisu Maison",
+        "es": "Tiramisú Casero"
+      },
+      "description": {
+        "ar": "محضّر يومياً بالقهوة | الحجم: عادي",
+        "en": "Prepared daily with coffee",
+        "fr": "Préparé quotidiennement au café",
+        "es": "Preparado diariamente con café"
+      },
+      "price": 32,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/ca_img_tiramisu.png"
+    }
+  ]
+}

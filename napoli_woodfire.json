@@ -1,0 +1,75 @@
+{
+  "client_id": "napoli_woodfire",
+  "shop_name": {
+    "ar": "نابولي وود فاير",
+    "en": "Napoli Woodfire",
+    "fr": "Napoli Feu de Bois",
+    "es": "Napoli Leña"
+  },
+  "tagline": {
+    "ar": "بيتزا إيطالية أصلية على الحطب",
+    "en": "Authentic Wood-Fired Italian Pizza",
+    "fr": "Authentique Pizza Italienne au Feu de Bois",
+    "es": "Auténtica Pizza Italiana al Horno de Leña"
+  },
+  "currency": {
+    "ar": "درهم",
+    "en": "MAD",
+    "fr": "DH",
+    "es": "MAD"
+  },
+  "accent_color": "#15803d",
+  "whatsapp": "",
+  "items": [
+    {
+      "id": "napoli_woodfire_1",
+      "category": {
+        "ar": "بيتزا نابوليتانا",
+        "en": "Neapolitan Pizza",
+        "fr": "Pizza Napolitaine",
+        "es": "Pizza Napolitana"
+      },
+      "name": {
+        "ar": "بيتزا مارغريتا بوفالا",
+        "en": "Margherita Bufala Pizza",
+        "fr": "Pizza Margherita Bufala",
+        "es": "Pizza Margherita Bufala"
+      },
+      "description": {
+        "ar": "صلصة طماطم سان مارزانو وموتزاريلا بافلو طازجة وريحان | الحجم: وسط",
+        "en": "San Marzano tomato sauce, fresh buffalo mozzarella, and basil",
+        "fr": "Sauce tomate San Marzano, mozzarella di bufala fraîche et basilic",
+        "es": "Salsa de tomate San Marzano, mozzarella de búfala fresca y albahaca"
+      },
+      "price": 75,
+      "portion_size": "Medium",
+      "available": true,
+      "image": "images/nw_img_margherita.png"
+    },
+    {
+      "id": "napoli_woodfire_2",
+      "category": {
+        "ar": "باستا",
+        "en": "Pasta",
+        "fr": "Pâtes",
+        "es": "Pasta"
+      },
+      "name": {
+        "ar": "فيتوتشيني ألفريدو بالدجاج",
+        "en": "Chicken Fettuccine Alfredo",
+        "fr": "Fettuccine Alfredo au Poulet",
+        "es": "Fettuccine Alfredo con Pollo"
+      },
+      "description": {
+        "ar": "مكرونة فيتوتشيني بصلصة الكريمة وجبن البارميزان والدجاج المشوي | الحجم: عادي",
+        "en": "Fettuccine pasta in creamy parmesan sauce with grilled chicken",
+        "fr": "Pâtes fettuccine à la sauce crémeuse au parmesan et poulet grillé",
+        "es": "Pasta fettuccine en salsa cremosa de parmesano con pollo a la parrilla"
+      },
+      "price": 85,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/nw_img_alfredo.png"
+    }
+  ]
+}

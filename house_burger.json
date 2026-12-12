@@ -1,0 +1,75 @@
+{
+  "client_id": "house_burger",
+  "shop_name": {
+    "ar": "برغر هاوس",
+    "en": "House Burger",
+    "fr": "House Burger",
+    "es": "House Burger"
+  },
+  "tagline": {
+    "ar": "برغر طازج على الفحم",
+    "en": "Fresh Charcoal-Grilled Burgers",
+    "fr": "Burgers Frais Grillés au Charbon",
+    "es": "Hamburguesas Frescas a la Brasa"
+  },
+  "currency": {
+    "ar": "درهم",
+    "en": "MAD",
+    "fr": "DH",
+    "es": "MAD"
+  },
+  "accent_color": "#dc2626",
+  "whatsapp": "212660000001",
+  "items": [
+    {
+      "id": "house_burger_1",
+      "category": {
+        "ar": "برغر",
+        "en": "Burgers",
+        "fr": "Burgers",
+        "es": "Hamburguesas"
+      },
+      "name": {
+        "ar": "كلاسيك سماش برغر",
+        "en": "Classic Smash Burger",
+        "fr": "Classic Smash Burger",
+        "es": "Classic Smash Burger"
+      },
+      "description": {
+        "ar": "لحم بقري وجبن شيدر | الحجم: عادي",
+        "en": "Beef and cheddar cheese",
+        "fr": "Bœuf et fromage cheddar",
+        "es": "Carne de res y queso cheddar"
+      },
+      "price": 55,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/hb_img_smash_burger.png"
+    },
+    {
+      "id": "house_burger_2",
+      "category": {
+        "ar": "أطباق رئيسية",
+        "en": "Main Courses",
+        "fr": "Plats Principaux",
+        "es": "Platos Principales"
+      },
+      "name": {
+        "ar": "بسطيلة بالدجاج",
+        "en": "Chicken Pastilla",
+        "fr": "Pastilla au Poulet",
+        "es": "Pastela de Pollo"
+      },
+      "description": {
+        "ar": "دجاج مفروم مع اللوز والفول السوداني | الحجم: عادي",
+        "en": "Shredded chicken with almonds and peanuts",
+        "fr": "Poulet effiloché aux amandes et cacahuetes",
+        "es": "Pollo desmenuzado con almendras y cacahuetes"
+      },
+      "price": 80,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/hb_img_chicken_pastilla.png"
+    }
+  ]
+}

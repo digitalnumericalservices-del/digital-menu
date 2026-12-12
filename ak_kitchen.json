@@ -1,0 +1,250 @@
+{
+  "client_id": "ak_kitchen",
+  "shop_name": {
+    "ar": "AK KITCHEN",
+    "en": "AK KITCHEN",
+    "fr": "AK KITCHEN",
+    "es": "AK KITCHEN"
+  },
+  "tagline": {
+    "ar": "Delicious & Tasty · Fresh Ingredients • Bold Flavors",
+    "en": "Delicious & Tasty · Fresh Ingredients • Bold Flavors",
+    "fr": "Délicieux & Savoureux · Ingrédients Frais • Saveurs Audacieuses",
+    "es": "Delicioso y Sabroso · Ingredientes Frescos • Sabores Intensos"
+  },
+  "currency": {
+    "ar": "روبية",
+    "en": "Rs.",
+    "fr": "Rs.",
+    "es": "Rs."
+  },
+  "accent_color": "#dc2626",
+  "whatsapp": "",
+  "items": [
+    {
+      "id": "ak_kitchen_1",
+      "category": {
+        "ar": "BURGERS",
+        "en": "Burgers",
+        "fr": "Burgers",
+        "es": "Hamburguesas"
+      },
+      "name": {
+        "ar": "Zinger Burger",
+        "en": "Zinger Burger",
+        "fr": "Burger Zinger",
+        "es": "Hamburguesa Zinger"
+      },
+      "description": {
+        "ar": "Crispy zinger chicken burger | Portion: Standard",
+        "en": "Crispy zinger chicken burger",
+        "fr": "Burger de poulet croustillant Zinger",
+        "es": "Hamburguesa de pollo crujiente Zinger"
+      },
+      "price": 550,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/ak_img_burger_top_right.png"
+    },
+    {
+      "id": "ak_kitchen_2",
+      "category": {
+        "ar": "BURGERS",
+        "en": "Burgers",
+        "fr": "Burgers",
+        "es": "Hamburguesas"
+      },
+      "name": {
+        "ar": "Double Zinger Burger",
+        "en": "Double Zinger Burger",
+        "fr": "Double Burger Zinger",
+        "es": "Hamburguesa Doble Zinger"
+      },
+      "description": {
+        "ar": "Double crispy zinger patty | Portion: Double",
+        "en": "Double crispy zinger patty",
+        "fr": "Double filet de poulet croustillant Zinger",
+        "es": "Doble filete de pollo crujiente Zinger"
+      },
+      "price": 720,
+      "portion_size": "Double",
+      "available": true,
+      "image": "images/ak_img_burger_top_right.png"
+    },
+    {
+      "id": "ak_kitchen_3",
+      "category": {
+        "ar": "SHAWARMA & ROLLS",
+        "en": "Shawarma & Rolls",
+        "fr": "Shawarma & Wraps",
+        "es": "Shawarma y Rollos"
+      },
+      "name": {
+        "ar": "Chicken Shawarma",
+        "en": "Chicken Shawarma",
+        "fr": "Shawarma Poulet",
+        "es": "Shawarma de Pollo"
+      },
+      "description": {
+        "ar": "Choices: Chicken Tikka, Fajita, BBQ Chicken | Portion: Standard",
+        "en": "Choices: Chicken Tikka, Fajita, BBQ Chicken",
+        "fr": "Choix : Poulet Tikka, Fajita, Poulet BBQ",
+        "es": "Opciones: Pollo Tikka, Fajita, Pollo BBQ"
+      },
+      "price": 280,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/ak_img_shawarma_rolls.png"
+    },
+    {
+      "id": "ak_kitchen_4",
+      "category": {
+        "ar": "SHAWARMA & ROLLS",
+        "en": "Shawarma & Rolls",
+        "fr": "Shawarma & Wraps",
+        "es": "Shawarma y Rollos"
+      },
+      "name": {
+        "ar": "Zinger Roll",
+        "en": "Zinger Roll",
+        "fr": "Wrap Zinger",
+        "es": "Rollo Zinger"
+      },
+      "description": {
+        "ar": "Choices: Chicken Tikka, Fajita, BBQ Chicken | Portion: Standard",
+        "en": "Choices: Chicken Tikka, Fajita, BBQ Chicken",
+        "fr": "Choix : Poulet Tikka, Fajita, Poulet BBQ",
+        "es": "Opciones: Pollo Tikka, Fajita, Pollo BBQ"
+      },
+      "price": 400,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/ak_img_shawarma_rolls.png"
+    },
+    {
+      "id": "ak_kitchen_5",
+      "category": {
+        "ar": "PIZZA",
+        "en": "Pizza",
+        "fr": "Pizzas",
+        "es": "Pizzas"
+      },
+      "name": {
+        "ar": "Medium Pizza",
+        "en": "Medium Pizza",
+        "fr": "Pizza Moyenne",
+        "es": "Pizza Mediana"
+      },
+      "description": {
+        "ar": "Freshly baked pizza | Size: Medium",
+        "en": "Freshly baked pizza (Medium)",
+        "fr": "Pizza fraîchement cuite (Moyenne)",
+        "es": "Pizza recién horneada (Mediana)"
+      },
+      "price": 1500,
+      "portion_size": "Medium",
+      "available": true,
+      "image": "images/ak_img_pizza_left.png"
+    },
+    {
+      "id": "ak_kitchen_6",
+      "category": {
+        "ar": "SNACKS",
+        "en": "Snacks",
+        "fr": "Snacks",
+        "es": "Snacks"
+      },
+      "name": {
+        "ar": "Masala Fries",
+        "en": "Masala Fries",
+        "fr": "Frites Masala",
+        "es": "Papas Masala"
+      },
+      "description": {
+        "ar": "Spiced masala fries | Portion: Standard",
+        "en": "Spiced masala fries",
+        "fr": "Frites épicées façon masala",
+        "es": "Papas fritas especiadas estilo masala"
+      },
+      "price": 300,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/ak_img_fries_basket.png"
+    },
+    {
+      "id": "ak_kitchen_7",
+      "category": {
+        "ar": "SNACKS",
+        "en": "Snacks",
+        "fr": "Snacks",
+        "es": "Snacks"
+      },
+      "name": {
+        "ar": "Chicken Wings (6 pcs)",
+        "en": "Chicken Wings (6 pcs)",
+        "fr": "Ailes de Poulet (6 pcs)",
+        "es": "Alitas de Pollo (6 uds)"
+      },
+      "description": {
+        "ar": "Crispy chicken wings | Portion: 6 pcs",
+        "en": "Crispy chicken wings (6 pcs)",
+        "fr": "Ailes de poulet croustillantes (6 pcs)",
+        "es": "Alitas de pollo crujientes (6 uds)"
+      },
+      "price": 500,
+      "portion_size": "6 pcs",
+      "available": true,
+      "image": "images/ak_img_wings_platter.png"
+    },
+    {
+      "id": "ak_kitchen_8",
+      "category": {
+        "ar": "SANDWICHES",
+        "en": "Sandwiches",
+        "fr": "Sandwichs",
+        "es": "Sándwiches"
+      },
+      "name": {
+        "ar": "Club Sandwich",
+        "en": "Club Sandwich",
+        "fr": "Club Sandwich",
+        "es": "Sándwich Club"
+      },
+      "description": {
+        "ar": "Toasted club sandwich | Portion: Standard",
+        "en": "Toasted club sandwich",
+        "fr": "Club sandwich grillé",
+        "es": "Sándwich club tostado"
+      },
+      "price": 450,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/ak_img_club_sandwiches.png"
+    },
+    {
+      "id": "ak_kitchen_9",
+      "category": {
+        "ar": "DRINKS",
+        "en": "Drinks",
+        "fr": "Boissons",
+        "es": "Bebidas"
+      },
+      "name": {
+        "ar": "Mint Margarita",
+        "en": "Mint Margarita",
+        "fr": "Margarita Menthe",
+        "es": "Margarita de Menta"
+      },
+      "description": {
+        "ar": "Refreshing mint margarita | Portion: Standard",
+        "en": "Refreshing mint margarita",
+        "fr": "Boisson rafraîchissante à la menthe",
+        "es": "Bebida refrescante de menta"
+      },
+      "price": 250,
+      "portion_size": "Standard",
+      "available": true,
+      "image": "images/ak_img_drinks_row.png"
+    }
+  ]
+}
