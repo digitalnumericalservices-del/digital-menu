@@ -1,0 +1,441 @@
+{
+  "ak_kitchen": {
+    "client_id": "ak_kitchen",
+    "shop_name": {
+      "ar": "AK KITCHEN",
+      "en": "AK KITCHEN",
+      "fr": "AK KITCHEN",
+      "es": "AK KITCHEN"
+    },
+    "tagline": {
+      "ar": "لذيذ وشهي · مكونات طازجة • نكهات جريئة",
+      "en": "Delicious & Tasty · Fresh Ingredients • Bold Flavors",
+      "fr": "Délicieux & Savoureux · Ingrédients Frais • Saveurs Audacieuses",
+      "es": "Delicioso y Sabroso · Ingredientes Frescos • Sabores Intensos"
+    },
+    "currency": {
+      "ar": "روبية",
+      "en": "Rs.",
+      "fr": "Rs.",
+      "es": "Rs."
+    },
+    "accent_color": "#dc2626",
+    "whatsapp": "",
+    "items": [
+      {
+        "id": "ak_kitchen-01",
+        "category": {
+          "ar": "برجر",
+          "en": "Burgers",
+          "fr": "Burgers",
+          "es": "Hamburguesas"
+        },
+        "name": {
+          "ar": "برجر زينجر",
+          "en": "Zinger Burger",
+          "fr": "Burger Zinger",
+          "es": "Hamburguesa Zinger"
+        },
+        "description": {
+          "ar": "برجر دجاج زينجر مقرمش | الحصة: عادية",
+          "en": "Crispy zinger chicken burger",
+          "fr": "Burger de poulet croustillant Zinger",
+          "es": "Hamburguesa de pollo crujiente Zinger"
+        },
+        "price": 550,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ak_img_burger_top_right.png"
+      },
+      {
+        "id": "ak_kitchen-02",
+        "category": {
+          "ar": "برجر",
+          "en": "Burgers",
+          "fr": "Burgers",
+          "es": "Hamburguesas"
+        },
+        "name": {
+          "ar": "برجر زينجر دبل",
+          "en": "Double Zinger Burger",
+          "fr": "Double Burger Zinger",
+          "es": "Hamburguesa Doble Zinger"
+        },
+        "description": {
+          "ar": "قطعتا دجاج زينجر مقرمشتان | الحصة: مزدوجة",
+          "en": "Double crispy zinger patty",
+          "fr": "Double filet de poulet croustillant Zinger",
+          "es": "Doble filete de pollo crujiente Zinger"
+        },
+        "price": 720,
+        "portion_size": "Double",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ak_img_burger_top_right.png"
+      },
+      {
+        "id": "ak_kitchen-03",
+        "category": {
+          "ar": "شاورما ولفائف",
+          "en": "Shawarma & Rolls",
+          "fr": "Shawarma & Wraps",
+          "es": "Shawarma y Rollos"
+        },
+        "name": {
+          "ar": "شاورما دجاج",
+          "en": "Chicken Shawarma",
+          "fr": "Shawarma Poulet",
+          "es": "Shawarma de Pollo"
+        },
+        "description": {
+          "ar": "الخيارات: دجاج تكا، فاهيتا، دجاج باربكيو | الحصة: عادية",
+          "en": "Choices: Chicken Tikka, Fajita, BBQ Chicken",
+          "fr": "Choix : Poulet Tikka, Fajita, Poulet BBQ",
+          "es": "Opciones: Pollo Tikka, Fajita, Pollo BBQ"
+        },
+        "price": 280,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ak_img_shawarma_rolls.png"
+      },
+      {
+        "id": "ak_kitchen-04",
+        "category": {
+          "ar": "شاورما ولفائف",
+          "en": "Shawarma & Rolls",
+          "fr": "Shawarma & Wraps",
+          "es": "Shawarma y Rollos"
+        },
+        "name": {
+          "ar": "رول زينجر",
+          "en": "Zinger Roll",
+          "fr": "Wrap Zinger",
+          "es": "Rollo Zinger"
+        },
+        "description": {
+          "ar": "الخيارات: دجاج تكا، فاهيتا، دجاج باربكيو | الحصة: عادية",
+          "en": "Choices: Chicken Tikka, Fajita, BBQ Chicken",
+          "fr": "Choix : Poulet Tikka, Fajita, Poulet BBQ",
+          "es": "Opciones: Pollo Tikka, Fajita, Pollo BBQ"
+        },
+        "price": 400,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ak_img_shawarma_rolls.png"
+      },
+      {
+        "id": "ak_kitchen-05",
+        "category": {
+          "ar": "بيتزا",
+          "en": "Pizza",
+          "fr": "Pizzas",
+          "es": "Pizzas"
+        },
+        "name": {
+          "ar": "بيتزا وسط",
+          "en": "Medium Pizza",
+          "fr": "Pizza Moyenne",
+          "es": "Pizza Mediana"
+        },
+        "description": {
+          "ar": "بيتزا طازجة من الفرن | الحجم: وسط",
+          "en": "Freshly baked pizza (Medium)",
+          "fr": "Pizza fraîchement cuite (Moyenne)",
+          "es": "Pizza recién horneada (Mediana)"
+        },
+        "price": 1500,
+        "portion_size": "Medium",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ak_img_pizza_left.png"
+      },
+      {
+        "id": "ak_kitchen-06",
+        "category": {
+          "ar": "وجبات خفيفة",
+          "en": "Snacks",
+          "fr": "Snacks",
+          "es": "Snacks"
+        },
+        "name": {
+          "ar": "بطاطس مسالا",
+          "en": "Masala Fries",
+          "fr": "Frites Masala",
+          "es": "Papas Masala"
+        },
+        "description": {
+          "ar": "بطاطس مقلية بتوابل المسالا | الحصة: عادية",
+          "en": "Spiced masala fries",
+          "fr": "Frites épicées façon masala",
+          "es": "Papas fritas especiadas estilo masala"
+        },
+        "price": 300,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ak_img_fries_basket.png"
+      },
+      {
+        "id": "ak_kitchen-07",
+        "category": {
+          "ar": "وجبات خفيفة",
+          "en": "Snacks",
+          "fr": "Snacks",
+          "es": "Snacks"
+        },
+        "name": {
+          "ar": "أجنحة دجاج (6 قطع)",
+          "en": "Chicken Wings (6 pcs)",
+          "fr": "Ailes de Poulet (6 pcs)",
+          "es": "Alitas de Pollo (6 uds)"
+        },
+        "description": {
+          "ar": "أجنحة دجاج مقرمشة | الحصة: 6 قطع",
+          "en": "Crispy chicken wings (6 pcs)",
+          "fr": "Ailes de poulet croustillantes (6 pcs)",
+          "es": "Alitas de pollo crujientes (6 uds)"
+        },
+        "price": 500,
+        "portion_size": "6 pcs",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ak_img_wings_platter.png"
+      },
+      {
+        "id": "ak_kitchen-08",
+        "category": {
+          "ar": "ساندويتشات",
+          "en": "Sandwiches",
+          "fr": "Sandwichs",
+          "es": "Sándwiches"
+        },
+        "name": {
+          "ar": "كلوب ساندويتش",
+          "en": "Club Sandwich",
+          "fr": "Club Sandwich",
+          "es": "Sándwich Club"
+        },
+        "description": {
+          "ar": "ساندويتش كلوب محمّص | الحصة: عادية",
+          "en": "Toasted club sandwich",
+          "fr": "Club sandwich grillé",
+          "es": "Sándwich club tostado"
+        },
+        "price": 450,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ak_img_club_sandwiches.png"
+      },
+      {
+        "id": "ak_kitchen-09",
+        "category": {
+          "ar": "مشروبات",
+          "en": "Drinks",
+          "fr": "Boissons",
+          "es": "Bebidas"
+        },
+        "name": {
+          "ar": "مارغريتا بالنعناع",
+          "en": "Mint Margarita",
+          "fr": "Margarita Menthe",
+          "es": "Margarita de Menta"
+        },
+        "description": {
+          "ar": "مارغريتا منعشة بالنعناع | الحصة: عادية",
+          "en": "Refreshing mint margarita",
+          "fr": "Boisson rafraîchissante à la menthe",
+          "es": "Bebida refrescante de menta"
+        },
+        "price": 250,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ak_img_drinks_row.png"
+      }
+    ]
+  },
+  "al_sham_grills": {
+    "client_id": "al_sham_grills",
+    "shop_name": {
+      "ar": "مشويات الشام",
+      "en": "Al-Sham Grills",
+      "fr": "Grillades Al-Sham",
+      "es": "Parrillas Al-Sham"
+    },
+    "tagline": {
+      "ar": "أشهى المشويات والمقبلات الشامية على الفحم",
+      "en": "Finest Charcoal Levantine Grills & Mezze",
+      "fr": "Meilleures Grillades Levantines au Charbon & Mezzés",
+      "es": "Las Mejores Parrillas Levantinas al Carbón y Mezze"
+    },
+    "currency": {
+      "ar": "ر.س",
+      "en": "SAR",
+      "fr": "SAR",
+      "es": "SAR"
+    },
+    "accent_color": "#b45309",
+    "whatsapp": "",
+    "items": [
+      {
+        "id": "al_sham_grills-01",
+        "category": {
+          "ar": "مشويات مشكلة",
+          "en": "Mixed Grills",
+          "fr": "Grillades Mixtes",
+          "es": "Parrillada Mixta"
+        },
+        "name": {
+          "ar": "مشكل مشويات شامية",
+          "en": "Levantine Mixed Grill Platter",
+          "fr": "Assiette de Grillades Mixtes Levantines",
+          "es": "Plato Mixto de Parrilla Levantina"
+        },
+        "description": {
+          "ar": "كباب حلبي، شيش طاووق، وأوصال لحم مشوية على الفحم مع خبز محمص | الحجم: كبير",
+          "en": "Aleppo kebab, shish tawook, and charcoal-grilled lamb cubes with toasted bread",
+          "fr": "Kebab d'Alep, chich taouk et cubes d'agneau grillés au charbon avec pain grillé",
+          "es": "Kebab de Alepo, shish tawook y cubos de cordero a la brasa con pan tostado"
+        },
+        "price": 68,
+        "portion_size": "Large",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "as_img_mixed_grill.png"
+      },
+      {
+        "id": "al_sham_grills-02",
+        "category": {
+          "ar": "مقبلات باردة",
+          "en": "Cold Mezze",
+          "fr": "Mezzés Froids",
+          "es": "Mezze Fríos"
+        },
+        "name": {
+          "ar": "حمص بيروتي",
+          "en": "Beiruti Hummus",
+          "fr": "Houmous Beyrouthin",
+          "es": "Hummus Beiruti"
+        },
+        "description": {
+          "ar": "حمص بالطحينة مع البقدونس والثوم وزيت الزيتون البكر | الحجم: عادي",
+          "en": "Creamy tahini hummus topped with parsley, garlic, and extra virgin olive oil",
+          "fr": "Houmous crémeux au tahini garni de persil, d'ail et d'huile d'olive vierge extra",
+          "es": "Hummus cremoso de tahini con perejil, ajo y aceite de oliva virgen extra"
+        },
+        "price": 18,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "as_img_hummus.png"
+      }
+    ]
+  },
+  "cafe_atlas": {
+    "client_id": "cafe_atlas",
+    "shop_name": {
+      "ar": "مقهى ومطعم الأطلس",
+      "en": "Atlas Café & Restaurant",
+      "fr": "Café & Restaurant Atlas",
+      "es": "Café y Restaurante Atlas"
+    },
+    "tagline": {
+      "ar": "قهوة مختصة ونكهات أصيلة",
+      "en": "Specialty Coffee & Authentic Flavors",
+      "fr": "Café de Spécialité & Saveurs Authentiques",
+      "es": "Café de Especialidad y Sabores Auténticos"
+    },
+    "currency": {
+      "ar": "درهم",
+      "en": "MAD",
+      "fr": "DH",
+      "es": "MAD"
+    },
+    "accent_color": "#d97706",
+    "whatsapp": "212660000000",
+    "items": [
+      {
+        "id": "cafe_atlas-01",
+        "category": {
+          "ar": "قهوة ومشروبات",
+          "en": "Coffee & Beverages",
+          "fr": "Café & Boissons",
+          "es": "Café y Bebidas"
+        },
+        "name": {
+          "ar": "إسبريسو مزدوج",
+          "en": "Double Espresso",
+          "fr": "Double Espresso",
+          "es": "Espresso Doble"
+        },
+        "description": {
+          "ar": "حبوب أرابيكا محمصة طازجة | الحجم: عادي",
+          "en": "Freshly roasted Arabica beans",
+          "fr": "Grains d'Arabica fraîchement torréfiés",
+          "es": "Granos de Arábica recién tostados"
+        },
+        "price": 18,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "https://media.istockphoto.com/id/1126871442/photo/coffee-cup.jpg?s=1024x1024&w=is&k=20&c=1HjwBfNBeyL1UGq--hi3DEqBLrAO5BYPKCaxK8EX5eg=",
+        "dish_photo_file": "ca_img_double_espresso.png"
+      },
+      {
+        "id": "cafe_atlas-02",
+        "category": {
+          "ar": "أطباق رئيسية",
+          "en": "Main Courses",
+          "fr": "Plats Principaux",
+          "es": "Platos Principales"
+        },
+        "name": {
+          "ar": "طاجين دجاج بالزيتون",
+          "en": "Chicken Tajine with Olives",
+          "fr": "Tajine de Poulet aux Olives",
+          "es": "Tajine de Pollo con Aceitunas"
+        },
+        "description": {
+          "ar": "يقدم ساخناً مع الخبز | الحجم: عادي",
+          "en": "Served hot with bread",
+          "fr": "Servi chaud avec du pain",
+          "es": "Servido caliente con pan"
+        },
+        "price": 65,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "https://media.istockphoto.com/id/1830172216/photo/tajine-zitoune-is-an-algerian-stew-dish-that-consists-of-chicken-cooked-with-carrots-and.jpg?s=1024x1024&w=is&k=20&c=jioWMGgDBUNXjhuTnUsRsHUJyxcXyznxEqB2rWN6Bmk=",
+        "dish_photo_file": "ca_img_chicken_tajine.png"
+      },
+      {
+        "id": "cafe_atlas-03",
+        "category": {
+          "ar": "حلويات",
+          "en": "Desserts",
+          "fr": "Desserts",
+          "es": "Postres"
+        },
+        "name": {
+          "ar": "تيراميسو منزلي",
+          "en": "Homemade Tiramisu",
+          "fr": "Tiramisu Maison",
+          "es": "Tiramisú Casero"
+        },
+        "description": {
+          "ar": "محضّر يومياً بالقهوة | الحجم: عادي",
+          "en": "Prepared daily with coffee",
+          "fr": "Préparé quotidiennement au café",
+          "es": "Preparado diariamente con café"
+        },
+        "price": 32,
+        "portion_size": "Standard",
+        "available": true,
+        "image": "",
+        "dish_photo_file": "ca_img_tiramisu.png"
+      }
+    ]
+  }
+}
