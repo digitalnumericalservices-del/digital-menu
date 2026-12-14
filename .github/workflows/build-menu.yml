@@ -1,0 +1,44 @@
+name: Build Menu Data
+
+on:
+  schedule:
+    # يعمل تلقائياً كل ساعة (يمكنك تعديله أو حذفه إذا أردت التشغيل اليدوي فقط)
+    - cron: "0 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "menu.py"
+      - "xlsx/**"
+      - ".github/workflows/build-menu.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run menu.py
+        env:
+          SHEET_CSV_URL: ${{ secrets.SHEET_CSV_URLS }}
+        run: python menu.py
+
+      - name: Commit and push updated data/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No changes in data/"
+          else
+            git commit -m "Update menu data via menu.py"
+            git push
+          fi
