@@ -167,7 +167,7 @@
           "es": "Pollo desmenuzado con almendras y cacahuetes"
         },
         "price": "80,00",
-        "available": true,
+        "available": false,
         "image": "",
         "dish_photo_file": "hb_img_chicken_pastilla.png",
         "portion_size": "Standard"
