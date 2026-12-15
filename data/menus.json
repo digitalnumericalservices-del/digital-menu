@@ -92,7 +92,7 @@
           "es": "Preparado diariamente con café"
         },
         "price": "32,00",
-        "available": false,
+        "available": true,
         "image": "",
         "dish_photo_file": "ca_img_tiramisu.png",
         "portion_size": "Standard"
